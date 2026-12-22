@@ -1,13 +1,22 @@
-
 <div align="center">
 
 <h1>
   <strong>
     <font face="Times New Roman">
-      HONDA UKM SEMPAYANG MANDIRI
+      LAPORAN PROJECT BESAR
+      SISTEM BASIS DATA
     </font>
   </strong>
 </h1>
+
+<h3>
+  <font face="Times New Roman">
+    "Perancangan dan Implementasi Basis Data pada Bengkel Honda UKM Sempayang Mandiri Menggunakan MySQL Pada Command Prompt (CMD)"
+  </font>
+</h3>
+
+</div>
+
 <div align="center">
 <img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/c345f269-c401-4409-8241-380070ba20e5" />
 
@@ -21,7 +30,7 @@
 
 </div>
 
-
+<div align="center">
 <p>
   <span>🏍️</span>&nbsp;&nbsp;
   <strong>MOTORCYCLE WORKSHOP</strong>
@@ -65,53 +74,56 @@ Video ini menampilkan demonstrasi proyek Database Honda UKM Sempayang Mandiri, m
 
 ### 📄 Project Documentation
 
-Dokumen ini berisi laporan lengkap pengerjaan proyek, meliputi analisis kebutuhan, perancangan database, Entity Relationship Diagram (ERD), tahapan normalisasi UNF hingga 3NF, serta implementasi dan pengujian database.
+Dokumen ini merupakan laporan akhir proyek Tugas Besar Sistem Basis Data yang membahas perancangan dan implementasi database pada Honda UKM Sempayang Mandiri.
 
-[![Read Project Report](https://img.shields.io/badge/READ-COMPLETE_PROJECT_REPORT-203653?style=for-the-badge&logo=adobeacrobatreader)](docs/laporan-database-bengkel.pdf)
----
+Laporan mencakup analisis kebutuhan, perancangan ERD, normalisasi UNF hingga 3NF, struktur tabel, serta implementasi dan pengujian database menggunakan MySQL/MariaDB.
 
-## ⚙️ DATABASE ARCHITECTURE
-
-Database `db_bengkel` dirancang menggunakan 10 tabel yang saling berhubungan.
-
-| **No.** | **Database Table** |
-|:---:|---|
-| 01 | 🔹 `Pihak` |
-| 02 | 🔹 `Kategori_Barang` |
-| 03 | 🔹 `Satuan` |
-| 04 | 🔹 `Barang` |
-| 05 | 🔹 `Jasa` |
-| 06 | 🔹 `Transaksi` |
-| 07 | 🔹 `Detail_Transaksi` |
-| 08 | 🔹 `Servis` |
-| 09 | 🔹 `Mutasi_Stok` |
-| 10 | 🔹 `Pembayaran` |
+[![Read Project Report](https://img.shields.io/badge/📄_READ-COMPLETE_PROJECT_REPORT-203653?style=for-the-badge)](TUBES_SBD_202512015_NurulHikmaAwalia.pdf)
 
 ---
+### 🗄️ Database SQL File
+
+File SQL ini berisi kumpulan perintah untuk membangun dan mengimplementasikan database Honda UKM Sempayang Mandiri menggunakan MySQL/MariaDB.
+
+Di dalamnya terdapat perintah pembuatan database, tabel, relasi antar tabel, serta query untuk mendukung pengelolaan data barang, jasa, transaksi, servis, pembayaran, dan mutasi stok.
+
+[![Download SQL Database](https://img.shields.io/badge/🗄️_DOWNLOAD-DATABASE_SQL_FILE-203653?style=for-the-badge)](DB_SBD_202512015_NurulHikmaAwalia.sql)
+
+---
+## ⚙️ DATABASE STRUCTURE
+
+| No. | Table Name | Description |
+|:---:|---|---|
+| 01 | `Pihak` | Data pihak terkait |
+| 02 | `Kategori_Barang` | Kategori barang |
+| 03 | `Satuan` | Satuan barang |
+| 04 | `Barang` | Data barang dan harga jual |
+| 05 | `Jasa` | Data layanan jasa |
+| 06 | `Transaksi` | Data transaksi |
+| 07 | `Detail_Transaksi` | Rincian transaksi |
+| 08 | `Servis` | Data pelayanan servis |
+| 09 | `Mutasi_Stok` | Riwayat perubahan stok |
+| 10 | `Pembayaran` | Data pembayaran |
+
+---
+## 🔧 SQL FEATURES
+
+File SQL mencakup beberapa implementasi perintah SQL:
+
+- `CREATE DATABASE` – Membuat database.
+- `CREATE TABLE` – Membuat tabel.
+- `INSERT` – Menambahkan data.
+- `SELECT` – Menampilkan data.
+- `UPDATE` – Memperbarui data.
+- `DELETE` – Menghapus data.
+- `JOIN` – Menggabungkan data antar tabel.
+- `PRIMARY KEY` & `FOREIGN KEY` – Mengatur relasi tabel.
 
 ## 🛠️ ENTITY RELATIONSHIP DIAGRAM
 
-![Final Entity Relationship Diagram](erd/erd-final.png)
+<img width="597" height="264" alt="image" src="https://github.com/user-attachments/assets/e14f14ba-a450-4cd7-afa7-259c72ec324e" />
 
-*Final Database Design – Honda UKM Sempayang Mandiri*
-
----
-
-## 🧩 DATABASE NORMALIZATION
-
-Proses normalisasi dilakukan melalui beberapa tahapan:
-
-- 🔹 **UNF** – Unnormalized Form
-- 🔹 **1NF** – First Normal Form
-- 🔹 **2NF** – Second Normal Form
-- 🔹 **3NF** – Third Normal Form
 
 ---
-
-### 🏁 HONDA UKM SEMPAYANG MANDIRI
-
-*Workshop Database Management System*
-
-STITEK BONTANG · 2026
 
 </div>
