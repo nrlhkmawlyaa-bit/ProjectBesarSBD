@@ -56,9 +56,10 @@ Proyek ini menerapkan konsep Sistem Basis Data, mulai dari perancangan tabel, no
 
 ### ▶️ Video Demonstration
 
-Video ini menampilkan proses demonstrasi proyek Database Honda UKM Sempayang Mandiri, mulai dari penjelasan struktur database hingga penerapan query SQL menggunakan MySQL/MariaDB.
+Video ini menampilkan demonstrasi proyek Database Honda UKM Sempayang Mandiri, mulai dari perancangan hingga implementasi database menggunakan MySQL/MariaDB.
 
-[![Watch Project Video](https://img.shields.io/badge/▶_WATCH_PROJECT_VIDEO-YouTube-red?style=for-the-badge&logo=youtube)](LINK_YOUTUBE_KAMU)
+[![Watch Project Video](https://img.shields.io/badge/▶_WATCH_PROJECT_VIDEO-YouTube-red?style=for-the-badge&logo=youtube)](https://youtu.be/KcuR3DJM5tE?si=-RqR7YSS6va63HPY)
+
 
 ---
 
